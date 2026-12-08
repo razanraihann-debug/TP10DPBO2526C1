@@ -124,5 +124,6 @@ Rute: `index.php?page=<halaman>&action=<aksi>` dengan aksi `index | create | edi
      lalu buka `http://localhost:8000`.
 
 # Dokumentasi
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)]([https://youtu.be/CJjBG8ejl94](https://youtu.be/THnDRXXFiXE?si=_Qp0OPKYd4nK7vyJ))
 
-Screen record penggunaan aplikasi (semua CRUD) ada di folder [`dokumentasi/`](dokumentasi/).
+klik untuk melihat video
