@@ -2,7 +2,6 @@
 Saya Razan Raihan Malik dengan NIM 2508838 mengerjakan Tugas Praktikum 10 pada Mata Kuliah Desain dan Pemrograman Berorientasi Objek (DPBO) untuk keberkahan-Nya maka saya tidak melakukan kecurangan seperti yang telah dispesifikasikan. Aamiin
 
 ## 1. Tema & Fitur
-```
 | Halaman | Fungsi |
 |---|---|
 | Dashboard | Ringkasan statistik + 5 peminjaman terbaru |
@@ -11,7 +10,7 @@ Saya Razan Raihan Malik dengan NIM 2508838 mengerjakan Tugas Praktikum 10 pada M
 | Penerbit | CRUD penerbit buku |
 | Anggota | CRUD anggota perpustakaan |
 | Peminjaman | CRUD transaksi peminjaman (terhubung ke Anggota & Buku) |
-```
+
 Fitur tambahan: validasi input di sisi server, pesan flash (sukses/gagal), konfirmasi hapus, proteksi hapus data yang masih dipakai relasi, serta tampilan responsif.
 
 ---
