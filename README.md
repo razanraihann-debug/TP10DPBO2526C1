@@ -1,7 +1,7 @@
 # Janji
 Saya Razan Raihan Malik dengan NIM 2508838 mengerjakan Tugas Praktikum 10 pada Mata Kuliah Desain dan Pemrograman Berorientasi Objek (DPBO) untuk keberkahan-Nya maka saya tidak melakukan kecurangan seperti yang telah dispesifikasikan. Aamiin
 
-## 1. Tema & Fitur
+# Tema & Fitur
 | Halaman | Fungsi |
 |---|---|
 | Dashboard | Ringkasan statistik + 5 peminjaman terbaru |
@@ -13,9 +13,7 @@ Saya Razan Raihan Malik dengan NIM 2508838 mengerjakan Tugas Praktikum 10 pada M
 
 Fitur tambahan: validasi input di sisi server, pesan flash (sukses/gagal), konfirmasi hapus, proteksi hapus data yang masih dipakai relasi, serta tampilan responsif.
 
----
-
-## 2. Desain Database
+# Desain Database
 
 **5 tabel** dan **4 relasi** (Primary Key → Foreign Key).
 
@@ -44,9 +42,7 @@ anggota (1) ──< peminjaman >── (1) buku
 
 Semua FK memakai `ON DELETE RESTRICT`, sehingga data induk yang masih dipakai tidak bisa dihapus (aplikasi menampilkan pesan yang ramah, bukan error).
 
----
-
-## 3. Struktur Proyek
+# Struktur Proyek
 
 ```
 TP10DPBO2526C/
@@ -77,9 +73,7 @@ TP10DPBO2526C/
 └── README.md
 ```
 
----
-
-## 4. Alur MVVM & Data Binding
+# Alur MVVM & Data Binding
 
 ```
 Browser ──> index.php (router) ──> ViewModel ──> Model ──> MySQL
@@ -112,9 +106,7 @@ Contoh `Views/kategori/row.html`:
 
 Rute: `index.php?page=<halaman>&action=<aksi>` dengan aksi `index | create | edit | store | update | delete` (store/update/delete hanya menerima `POST`).
 
----
-
-## 5. Cara Menjalankan
+# Cara Menjalankan
 
 **Kebutuhan:** PHP 8.0+ (ekstensi `pdo_mysql`) dan MySQL/MariaDB (XAMPP / Laragon / dsb).
 
@@ -131,19 +123,6 @@ Rute: `index.php?page=<halaman>&action=<aksi>` dengan aksi `index | create | edi
      ```
      lalu buka `http://localhost:8000`.
 
----
-
-## 6. Dokumentasi
+# Dokumentasi
 
 Screen record penggunaan aplikasi (semua CRUD) ada di folder [`dokumentasi/`](dokumentasi/).
-
----
-
-## 7. Checklist Ketentuan Tugas
-
-- [x] Minimal 4 tabel → **5 tabel**
-- [x] Setiap tabel minimal 2 kolom
-- [x] Minimal 2 relasi PK–FK → **4 relasi**
-- [x] CRUD untuk semua tabel
-- [x] Struktur `config/`, `Models/`, `ViewModels/`, `Views/`, `index.php`
-- [x] View `.html` murni + placeholder `{{...}}` (`file_get_contents()` + `str_replace()` + `htmlspecialchars()`)
