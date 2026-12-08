@@ -1,0 +1,51 @@
+<header class="page-head">
+    <div>
+        <p class="eyebrow">Ringkasan</p>
+        <h1>Selamat datang di Perpustakaan Mini</h1>
+        <p class="sub">Kelola koleksi buku, anggota, dan transaksi peminjaman dalam satu tempat.</p>
+    </div>
+</header>
+
+<section class="stats">
+    <a class="stat stat-green" href="index.php?page=buku">
+        <span class="stat-num">{{total_buku}}</span>
+        <span class="stat-label">Judul Buku</span>
+    </a>
+    <a class="stat stat-gold" href="index.php?page=peminjaman">
+        <span class="stat-num">{{sedang_dipinjam}}</span>
+        <span class="stat-label">Sedang Dipinjam</span>
+    </a>
+    <a class="stat stat-terra" href="index.php?page=anggota">
+        <span class="stat-num">{{total_anggota}}</span>
+        <span class="stat-label">Anggota</span>
+    </a>
+    <a class="stat" href="index.php?page=kategori">
+        <span class="stat-num">{{total_kategori}}</span>
+        <span class="stat-label">Kategori</span>
+    </a>
+    <a class="stat" href="index.php?page=penerbit">
+        <span class="stat-num">{{total_penerbit}}</span>
+        <span class="stat-label">Penerbit</span>
+    </a>
+    <a class="stat" href="index.php?page=peminjaman">
+        <span class="stat-num">{{total_peminjaman}}</span>
+        <span class="stat-label">Total Transaksi</span>
+    </a>
+</section>
+
+<section class="card">
+    <div class="card-head">
+        <h2>Peminjaman Terbaru</h2>
+        <a class="link" href="index.php?page=peminjaman">Lihat semua →</a>
+    </div>
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr><th>Anggota</th><th>Buku</th><th>Tanggal Pinjam</th><th>Status</th></tr>
+            </thead>
+            <tbody>
+                {{{recent_rows}}}
+            </tbody>
+        </table>
+    </div>
+</section>

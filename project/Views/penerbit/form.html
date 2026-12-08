@@ -1,0 +1,30 @@
+<header class="page-head">
+    <div>
+        <p class="eyebrow">Formulir</p>
+        <h1>{{form_title}}</h1>
+    </div>
+    <a class="btn btn-ghost" href="{{back_url}}">← Kembali</a>
+</header>
+
+{{{error}}}
+
+<section class="card form-card">
+    <form method="post" action="{{action}}">
+        <input type="hidden" name="id" value="{{id}}">
+
+        <div class="field">
+            <label for="nama_penerbit">Nama Penerbit</label>
+            <input type="text" id="nama_penerbit" name="nama_penerbit" value="{{nama_penerbit}}" maxlength="120" placeholder="Contoh: Gramedia Pustaka Utama" required>
+        </div>
+
+        <div class="field">
+            <label for="kota">Kota</label>
+            <input type="text" id="kota" name="kota" value="{{kota}}" maxlength="80" placeholder="Contoh: Jakarta" required>
+        </div>
+
+        <div class="form-actions">
+            <button class="btn btn-primary" type="submit">{{submit_label}}</button>
+            <a class="btn btn-ghost" href="{{back_url}}">Batal</a>
+        </div>
+    </form>
+</section>

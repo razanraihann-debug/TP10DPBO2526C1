@@ -1,0 +1,26 @@
+<header class="page-head">
+    <div>
+        <p class="eyebrow">Master Data</p>
+        <h1>Kategori</h1>
+        <p class="sub">{{total}} kategori terdaftar</p>
+    </div>
+    <a class="btn btn-primary" href="index.php?page=kategori&amp;action=create">+ Tambah Kategori</a>
+</header>
+
+<section class="card">
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th class="col-no">No</th>
+                    <th>Nama Kategori</th>
+                    <th>Deskripsi</th>
+                    <th class="col-actions">Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+                {{{rows}}}
+            </tbody>
+        </table>
+    </div>
+</section>

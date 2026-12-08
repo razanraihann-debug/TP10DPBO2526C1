@@ -1,0 +1,12 @@
+<tr>
+    <td class="col-no">{{no}}</td>
+    <td class="strong">{{nama_kategori}}</td>
+    <td>{{deskripsi}}</td>
+    <td class="col-actions">
+        <a class="btn btn-sm btn-ghost" href="index.php?page=kategori&amp;action=edit&amp;id={{id}}">Ubah</a>
+        <form class="inline" method="post" action="index.php?page=kategori&amp;action=delete" data-confirm="Hapus kategori ini?">
+            <input type="hidden" name="id" value="{{id}}">
+            <button class="btn btn-sm btn-danger" type="submit">Hapus</button>
+        </form>
+    </td>
+</tr>

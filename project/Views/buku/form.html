@@ -1,0 +1,56 @@
+<header class="page-head">
+    <div>
+        <p class="eyebrow">Formulir</p>
+        <h1>{{form_title}}</h1>
+    </div>
+    <a class="btn btn-ghost" href="{{back_url}}">← Kembali</a>
+</header>
+
+{{{error}}}
+
+<section class="card form-card">
+    <form method="post" action="{{action}}">
+        <input type="hidden" name="id" value="{{id}}">
+
+        <div class="field">
+            <label for="judul">Judul Buku</label>
+            <input type="text" id="judul" name="judul" value="{{judul}}" maxlength="200" placeholder="Judul buku" required>
+        </div>
+
+        <div class="field">
+            <label for="pengarang">Pengarang</label>
+            <input type="text" id="pengarang" name="pengarang" value="{{pengarang}}" maxlength="120" placeholder="Nama pengarang" required>
+        </div>
+
+        <div class="field-row">
+            <div class="field">
+                <label for="id_kategori">Kategori</label>
+                <select id="id_kategori" name="id_kategori" required>
+                    {{{opsi_kategori}}}
+                </select>
+            </div>
+            <div class="field">
+                <label for="id_penerbit">Penerbit</label>
+                <select id="id_penerbit" name="id_penerbit" required>
+                    {{{opsi_penerbit}}}
+                </select>
+            </div>
+        </div>
+
+        <div class="field-row">
+            <div class="field">
+                <label for="tahun_terbit">Tahun Terbit</label>
+                <input type="number" id="tahun_terbit" name="tahun_terbit" value="{{tahun_terbit}}" min="1000" max="2100" required>
+            </div>
+            <div class="field">
+                <label for="stok">Stok</label>
+                <input type="number" id="stok" name="stok" value="{{stok}}" min="0" required>
+            </div>
+        </div>
+
+        <div class="form-actions">
+            <button class="btn btn-primary" type="submit">{{submit_label}}</button>
+            <a class="btn btn-ghost" href="{{back_url}}">Batal</a>
+        </div>
+    </form>
+</section>

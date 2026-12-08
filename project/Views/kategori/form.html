@@ -1,0 +1,30 @@
+<header class="page-head">
+    <div>
+        <p class="eyebrow">Formulir</p>
+        <h1>{{form_title}}</h1>
+    </div>
+    <a class="btn btn-ghost" href="{{back_url}}">← Kembali</a>
+</header>
+
+{{{error}}}
+
+<section class="card form-card">
+    <form method="post" action="{{action}}">
+        <input type="hidden" name="id" value="{{id}}">
+
+        <div class="field">
+            <label for="nama_kategori">Nama Kategori</label>
+            <input type="text" id="nama_kategori" name="nama_kategori" value="{{nama_kategori}}" maxlength="100" placeholder="Contoh: Novel" required>
+        </div>
+
+        <div class="field">
+            <label for="deskripsi">Deskripsi <span class="opt">(opsional)</span></label>
+            <textarea id="deskripsi" name="deskripsi" rows="4" placeholder="Penjelasan singkat kategori">{{deskripsi}}</textarea>
+        </div>
+
+        <div class="form-actions">
+            <button class="btn btn-primary" type="submit">{{submit_label}}</button>
+            <a class="btn btn-ghost" href="{{back_url}}">Batal</a>
+        </div>
+    </form>
+</section>

@@ -1,0 +1,29 @@
+<header class="page-head">
+    <div>
+        <p class="eyebrow">Transaksi</p>
+        <h1>Peminjaman</h1>
+        <p class="sub">{{total}} transaksi tercatat</p>
+    </div>
+    <a class="btn btn-primary" href="index.php?page=peminjaman&amp;action=create">+ Catat Peminjaman</a>
+</header>
+
+<section class="card">
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th class="col-no">No</th>
+                    <th>Anggota</th>
+                    <th>Buku</th>
+                    <th>Tgl Pinjam</th>
+                    <th>Tgl Kembali</th>
+                    <th>Status</th>
+                    <th class="col-actions">Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+                {{{rows}}}
+            </tbody>
+        </table>
+    </div>
+</section>

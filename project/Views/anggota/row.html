@@ -1,0 +1,14 @@
+<tr>
+    <td class="col-no">{{no}}</td>
+    <td class="strong">{{nama}}</td>
+    <td>{{email}}</td>
+    <td>{{telepon}}</td>
+    <td>{{alamat}}</td>
+    <td class="col-actions">
+        <a class="btn btn-sm btn-ghost" href="index.php?page=anggota&amp;action=edit&amp;id={{id}}">Ubah</a>
+        <form class="inline" method="post" action="index.php?page=anggota&amp;action=delete" data-confirm="Hapus anggota ini?">
+            <input type="hidden" name="id" value="{{id}}">
+            <button class="btn btn-sm btn-danger" type="submit">Hapus</button>
+        </form>
+    </td>
+</tr>

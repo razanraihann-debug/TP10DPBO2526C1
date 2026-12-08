@@ -1,0 +1,15 @@
+<tr>
+    <td class="col-no">{{no}}</td>
+    <td class="strong">{{nama_anggota}}</td>
+    <td>{{judul_buku}}</td>
+    <td>{{tanggal_pinjam}}</td>
+    <td>{{tanggal_kembali}}</td>
+    <td><span class="badge {{badge_class}}">{{status}}</span></td>
+    <td class="col-actions">
+        <a class="btn btn-sm btn-ghost" href="index.php?page=peminjaman&amp;action=edit&amp;id={{id}}">Ubah</a>
+        <form class="inline" method="post" action="index.php?page=peminjaman&amp;action=delete" data-confirm="Hapus catatan peminjaman ini?">
+            <input type="hidden" name="id" value="{{id}}">
+            <button class="btn btn-sm btn-danger" type="submit">Hapus</button>
+        </form>
+    </td>
+</tr>

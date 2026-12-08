@@ -1,0 +1,12 @@
+<tr>
+    <td class="col-no">{{no}}</td>
+    <td class="strong">{{nama_penerbit}}</td>
+    <td>{{kota}}</td>
+    <td class="col-actions">
+        <a class="btn btn-sm btn-ghost" href="index.php?page=penerbit&amp;action=edit&amp;id={{id}}">Ubah</a>
+        <form class="inline" method="post" action="index.php?page=penerbit&amp;action=delete" data-confirm="Hapus penerbit ini?">
+            <input type="hidden" name="id" value="{{id}}">
+            <button class="btn btn-sm btn-danger" type="submit">Hapus</button>
+        </form>
+    </td>
+</tr>

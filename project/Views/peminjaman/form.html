@@ -1,0 +1,53 @@
+<header class="page-head">
+    <div>
+        <p class="eyebrow">Formulir</p>
+        <h1>{{form_title}}</h1>
+    </div>
+    <a class="btn btn-ghost" href="{{back_url}}">← Kembali</a>
+</header>
+
+{{{error}}}
+
+<section class="card form-card">
+    <form method="post" action="{{action}}">
+        <input type="hidden" name="id" value="{{id}}">
+
+        <div class="field-row">
+            <div class="field">
+                <label for="id_anggota">Anggota</label>
+                <select id="id_anggota" name="id_anggota" required>
+                    {{{opsi_anggota}}}
+                </select>
+            </div>
+            <div class="field">
+                <label for="id_buku">Buku</label>
+                <select id="id_buku" name="id_buku" required>
+                    {{{opsi_buku}}}
+                </select>
+            </div>
+        </div>
+
+        <div class="field-row">
+            <div class="field">
+                <label for="tanggal_pinjam">Tanggal Pinjam</label>
+                <input type="date" id="tanggal_pinjam" name="tanggal_pinjam" value="{{tanggal_pinjam}}" required>
+            </div>
+            <div class="field">
+                <label for="tanggal_kembali">Tanggal Kembali <span class="opt">(opsional)</span></label>
+                <input type="date" id="tanggal_kembali" name="tanggal_kembali" value="{{tanggal_kembali}}">
+            </div>
+        </div>
+
+        <div class="field">
+            <label for="status">Status</label>
+            <select id="status" name="status" required>
+                {{{opsi_status}}}
+            </select>
+        </div>
+
+        <div class="form-actions">
+            <button class="btn btn-primary" type="submit">{{submit_label}}</button>
+            <a class="btn btn-ghost" href="{{back_url}}">Batal</a>
+        </div>
+    </form>
+</section>

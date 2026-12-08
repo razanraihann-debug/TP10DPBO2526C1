@@ -1,0 +1,41 @@
+<header class="page-head">
+    <div>
+        <p class="eyebrow">Formulir</p>
+        <h1>{{form_title}}</h1>
+    </div>
+    <a class="btn btn-ghost" href="{{back_url}}">← Kembali</a>
+</header>
+
+{{{error}}}
+
+<section class="card form-card">
+    <form method="post" action="{{action}}">
+        <input type="hidden" name="id" value="{{id}}">
+
+        <div class="field">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" name="nama" value="{{nama}}" maxlength="100" placeholder="Nama anggota" required>
+        </div>
+
+        <div class="field-row">
+            <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" value="{{email}}" maxlength="120" placeholder="nama@email.com" required>
+            </div>
+            <div class="field">
+                <label for="telepon">Telepon <span class="opt">(opsional)</span></label>
+                <input type="text" id="telepon" name="telepon" value="{{telepon}}" maxlength="20" placeholder="08xxxxxxxxxx">
+            </div>
+        </div>
+
+        <div class="field">
+            <label for="alamat">Alamat <span class="opt">(opsional)</span></label>
+            <input type="text" id="alamat" name="alamat" value="{{alamat}}" maxlength="255" placeholder="Alamat domisili">
+        </div>
+
+        <div class="form-actions">
+            <button class="btn btn-primary" type="submit">{{submit_label}}</button>
+            <a class="btn btn-ghost" href="{{back_url}}">Batal</a>
+        </div>
+    </form>
+</section>
